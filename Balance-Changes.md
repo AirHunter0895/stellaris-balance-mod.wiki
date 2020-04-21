@@ -1,6 +1,6 @@
-## TRADITIONS
 ## CIVICS
-* Corvee System now gives +80% Pop Growth from Immigration (this is just temporary to demonstrate the organization and for placeholder purposes, not an actual balance change)
+* Changed _Efficient Bureaucracy_ from `+10% Administrative Capacity` to `+30% Administrative Capacity` bonus. (placeholder example, not an actual change)
+## TRADITIONS
 ## ASCENSION PERKS
 ## ORIGINS
 ## TRAITS
