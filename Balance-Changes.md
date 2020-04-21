@@ -12,7 +12,7 @@
  * `Idealistic Foundation` (+10% happiness(crime, stab), Governing Ethics attraction) TODO
  * `Shadow Council` (+0.5 Influence/month(remove some modifier), NOTE:Add 10% extra Trade and amenities)  TODO
  * `Nationalistic Zeal` (+1Max rivalries and -20% war exhaustion(removing claim cost))
- * `Barbaric Despoilers` (naval cap +33%, NOTE:Increase rewards from despolation)
+ * `Barbaric Despoilers` (naval cap +33%, NOTE:See about Increasing rewards from despolation)
  * `Warrior Culture` (Army upkeep -20%)  
  * `Aristocratic Elite` (nobles +8 amenities)
  * `Beacon of liberty` (+20% unity)
