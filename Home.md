@@ -1,1 +1,2 @@
-* Make sure all changes done in code is also reflected in the "Balance Changes" wiki page. (E.g. "- Changed 'Efficient Bureaucracy' from '+10% Administrative Capacity' to '+30% Administrative Capacity')"
+* Make sure all changes done in code is also reflected in the "Balance Changes" wiki page.
+* (E.g. "- Changed 'Efficient Bureaucracy' from '+10% Administrative Capacity' to '+30% Administrative Capacity')"
