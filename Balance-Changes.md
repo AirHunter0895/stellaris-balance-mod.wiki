@@ -23,7 +23,8 @@
  * `Parliamentary System` (+33% faction infuence & +50% ethic shift)
  * `Free haven` (100% immigration pull)
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
- **All not mentioned have been discussed**
+ 
+**All not mentioned have been discussed**
 ## TRADITIONS
 ## ASCENSION PERKS
 ## ORIGINS
