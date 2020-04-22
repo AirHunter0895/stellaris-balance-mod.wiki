@@ -22,7 +22,7 @@
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
 
 **Megacorp**
- * `Criminal heritage` (More base crime, More crime from branch offices, Less cost for branch offices(Suggestions currently)) TODO
+ * `Criminal heritage` (75 base crime from Branch office, More crime from branch offices buildings, Less cost for branch offices(Suggestions currently)) TODO
  * `Trading posts` (Mining station output +10% & Research station output +10%)
  * `Ruthless competition` (-25% pop demotion time +25% Leader xp gain)
  * `Franchising` (-15% Branch office discount)
