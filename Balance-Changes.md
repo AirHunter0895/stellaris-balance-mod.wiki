@@ -1,7 +1,4 @@
 ## CIVICS
-**Megacorp**
- * `Criminal heritage` (More base crime, More crime from branch offices, Less cost for branch offices) TODO
-
 **Standard**
  * `Feudal Realm` TODO
  * `Philosopher king` (Experience gain(25%))
@@ -12,7 +9,7 @@
  * `Idealistic Foundation` (+10% happiness(crime, stab), Governing Ethics attraction) TODO
  * `Shadow Council` (+0.5 Influence/month(remove some modifier), NOTE:Add 10% extra Trade and amenities)
  * `Nationalistic Zeal` (+1Max rivalries and -20% war exhaustion(removing claim cost))
- * `Barbaric Despoilers` (naval cap +33%, NOTE:See about Increasing rewards from despolation)
+ * `Barbaric Despoilers` (naval cap +33%, *NOTE:See about Increasing rewards from despolation)
  * `Warrior Culture` (Army upkeep -20%)  
  * `Aristocratic Elite` (nobles +8 amenities)
  * `Beacon of liberty` (+20% unity)
@@ -24,8 +21,15 @@
  * `Free haven` (100% immigration pull)
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
 
+**Megacorp**
+ * `Criminal heritage` (More base crime, More crime from branch offices, Less cost for branch offices(Suggestions currently)) TODO
+ * `Trading posts` (Mining station output +10% & Research station output +10%)
+ * `Ruthless competition` (-25% pop demotion time +25% Leader xp gain)
+ * `Franchising` (-15% Branch office discount)
+ * `Media conglomerate` (Happiness +10% replace war exhaustion with -20% edict cost)
+
 **Hive minds**
- * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan +1 level cap) 
+ * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan) 
  * `Subsumed will` (Deviancy -20%)
  * `Divided Attention` (+20% Admin cap)
  * `Subspace Ephapse` (+25% Naval cap & +10 fleet command limit)
@@ -34,7 +38,15 @@
  * NOTE: Ascetic might need a nerf.
 
 **Machine**
-
+ * `Delegated functions` TODO
+ * `Zero waster protocols` (-5% job upkeep)
+ * `Warbots` (Make a custom army for it(Idea)) TODO
+ * `Static research` (+5% research speed)
+ * `Factory overclocking` (+25% Leader xp gain, potentially adding +2 leader lvl cap) 
+ * `OTA updates` (-20% deviancy)
+ * `Unitary cohesion` (+20% unity)
+ * `Constrocto bot` (+10% build speed)
+ * `Assimilators` (Increase opinion malus to 500(Spiritualists 1000))
 
 **All not mentioned have been discussed**
 ## TRADITIONS
