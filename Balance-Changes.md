@@ -22,7 +22,7 @@
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
 
 **Megacorp**
- * `Criminal heritage` (75 base crime from Branch office, More crime from branch offices buildings, Less cost for branch offices(Suggestions currently)) TODO
+ * `Criminal heritage` (NOTE: Add building variant for criminal heritage and gospel of the masses)
  * `Trading posts` (Mining station output +10% & Research station output +10%)
  * `Ruthless competition` (-25% pop demotion time +25% Leader xp gain)
  * `Franchising` (-15% Branch office discount)
@@ -30,7 +30,6 @@
  * `Naval contractors` (-10% ship build cost(may or may not remove naval cap bonus))
  * `Private prospectors` (-33% Empire sprawl from colonies) TODO
  * `Brand loyalty` (+20% unity) NOTE: Might remove unity buff
- * NOTE: Add building variant for criminal heritage and gospel of the masses
 
 **Hive minds**
  * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan) 
