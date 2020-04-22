@@ -10,7 +10,7 @@
  * `Byzantine Bureaucracy` (Add -10% Pop Amenities Upkeep)      
  * `Corvée system` (Resettlement -25% & Housing -10%) 
  * `Idealistic Foundation` (+10% happiness(crime, stab), Governing Ethics attraction) TODO
- * `Shadow Council` (+0.5 Influence/month(remove some modifier), NOTE:Add 10% extra Trade and amenities)  TODO
+ * `Shadow Council` (+0.5 Influence/month(remove some modifier), NOTE:Add 10% extra Trade and amenities)
  * `Nationalistic Zeal` (+1Max rivalries and -20% war exhaustion(removing claim cost))
  * `Barbaric Despoilers` (naval cap +33%, NOTE:See about Increasing rewards from despolation)
  * `Warrior Culture` (Army upkeep -20%)  
