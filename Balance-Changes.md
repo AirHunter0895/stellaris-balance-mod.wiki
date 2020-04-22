@@ -53,5 +53,29 @@
 ## ASCENSION PERKS
 ## ORIGINS
 ## TRAITS 
+**Standard**
+ * `Resilient` (Defense army health +50%)
+ * `Conformist` (1 point & 20% ethics attraction)
+ * `Deviants` (-20% ethics attraction)
+ * `Venerable` (3 points +80 lifespan)
+ * `Enduring` (+25 lifespan)
+ * `Very Strong` (7.5% basic resource output)
+ *`Unruly` (1 point)
+ *`Docile` (1 point) 
+
+**Machine**
+ * `Luxerious` (+25% pop assembly cost)
+ * `Recycled` (-25% pop assembly cost)
+ * `mass produced` (+10% pop assembly speed)
+ * `custom made` (-10% pop assembly speed)
+ * `Uncanny` (2 points)
+ * `Emotion emulators` (2 points)
+ * `High bandwith` (1 point)
+ * `Streamlined protocols` (1 point)
+
+**Lithoid**
+ * `Gaseous Byproducts` (0.03 gas/pop)
+ * `Scintillating Skin` (0.03 crystals/pop)
+ * `Volatile Excretions` (0.03 motes/pop)
 
 **Note: I use commas as a divider for different ideas.**
