@@ -30,7 +30,7 @@
  * `Naval contractors` (-10% ship build cost(may or may not remove naval cap bonus))
  * `Private prospectors` (-33% Empire sprawl from colonies) TODO
  * `Brand loyalty` (+20% unity) NOTE: Might remove unity buff
-
+ * NOTE: Add variant for criminal heritage and gospel of the masses
 **Hive minds**
  * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan) 
  * `Subsumed will` (Deviancy -20%)
