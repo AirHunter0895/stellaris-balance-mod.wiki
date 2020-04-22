@@ -1,21 +1,20 @@
 ## CIVICS
 **Standard**
- * `Feudal Realm` (-20% sprawl from pops, try to add hegemon wargoal/add vassalize whenever) NOTE: Custom tool tip "Challenging civic"
+ * `Feudal Realm` (Custom tool tip "Challenging civic")
  * `Philosopher king` (Experience gain(25%))
  * `Environmentalist` (-10% cg upkeep & -5% job upkeep)
  * `Efficient Bureaucracy` (Administrative cap +20%)
  * `Byzantine Bureaucracy` (Add -10% Pop Amenities Upkeep)      
  * `Corvée system` (Resettlement -25% & Housing -10%) 
- * `Idealistic Foundation` (+10% happiness & culture workers -20% cg job upkeep)
- * `Shadow Council` (+0.5 Influence/month(remove some modifier), NOTE:Add 10% extra Trade and amenities)
+ * `Idealistic Foundation` (+10% happiness & medical workers +2 unity)
+ * `Shadow Council` (ruler +10% trade and amenities)
  * `Nationalistic Zeal` (+1Max rivalries and -20% war exhaustion(removing claim cost))
- * `Barbaric Despoilers` (naval cap +33%, *NOTE:See about Increasing rewards from despolation)
+ * `Barbaric Despoilers` (Ship build cost -15% & opinion malus tripled)
  * `Warrior Culture` (Army upkeep -20%)  
  * `Aristocratic Elite` (nobles +8 amenities)
  * `Beacon of liberty` (+20% unity)
  * `Imperial Cult` (25% governing ethics attraction)
  * `Cutthroat politics` (-25% edict cost)
- * `Police state` TODO/leave
  * `Citizen Service` (Naval cap +25%)
  * `Parliamentary System` (+33% faction infuence & +50% ethic shift)
  * `Free haven` (100% immigration pull)
@@ -26,28 +25,26 @@
  * `Trading posts` (Mining station output +10% & Research station output +10%)
  * `Ruthless competition` (-25% pop demotion time +25% Leader xp gain)
  * `Franchising` (-15% Branch office discount)
- * `Media conglomerate` (Happiness +10% -15% edict cost(replace war ex))
- * `Naval contractors` (-10% ship build cost(may or may not remove naval cap bonus))
- * `Private prospectors` (-33% Empire sprawl from colonies) TODO
- * `Brand loyalty` (+20% unity) NOTE: Might remove unity buff
+ * `Media conglomerate` (Happiness +10% -10% edict cost(replace war ex))
+ * `Naval contractors` (-10% ship build cost(removing naval cap))
+ * `Private prospectors` (-33% Empire sprawl from colonies & systems)
 
 **Hive minds**
  * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan) 
  * `Subsumed will` (Deviancy -20%)
  * `Divided Attention` (+20% Admin cap)
  * `Subspace Ephapse` (+25% Naval cap & +10 fleet command limit)
- * `Strength of legions` TODO
+ * `Strength of legions` (-50% Army build speed & +25% Army damage & -25% army upkeep(removing experience))
  * `Natural neural networks` (research alternative +2)
  * NOTE: Ascetic might need a nerf.
 
 **Machine**
- * `Delegated functions` TODO
- * `Zero waster protocols` (-5% job upkeep)
- * `Warbots` (Make a custom army for it(Idea)) TODO
+ * `Delegated functions` (Complex drone output +5%)
+ * `Zero waste protocols` (-5% job upkeep)
+ * `Warbots` (-50% Army build speed & +25% Army damage & -25% Army upkeep(removing experience))
  * `Static research` (+5% research speed)
  * `Factory overclocking` (+25% Leader xp gain, potentially adding +2 leader lvl cap) 
  * `OTA updates` (-20% deviancy)
- * `Unitary cohesion` (+20% unity) NOTE: Might remove unity buff
  * `Constrocto bot` (+10% build speed)
  * `Assimilators` (Increase opinion malus to 500(Spiritualists 1000))
 
