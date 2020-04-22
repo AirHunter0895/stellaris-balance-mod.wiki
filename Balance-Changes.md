@@ -26,7 +26,10 @@
  * `Trading posts` (Mining station output +10% & Research station output +10%)
  * `Ruthless competition` (-25% pop demotion time +25% Leader xp gain)
  * `Franchising` (-15% Branch office discount)
- * `Media conglomerate` (Happiness +10% replace war exhaustion with -20% edict cost)
+ * `Media conglomerate` (Happiness +10% -15% edict cost(replace war ex))
+ * `Naval contractors` (-10% ship build cost(may or may not remove naval cap bonus))
+ * `Private prospectors` (-33% Empire sprawl from colonies) TODO
+ * `Brand loyalty` (+20% unity) NOTE: Might remove unity buff
 
 **Hive minds**
  * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan) 
@@ -44,7 +47,7 @@
  * `Static research` (+5% research speed)
  * `Factory overclocking` (+25% Leader xp gain, potentially adding +2 leader lvl cap) 
  * `OTA updates` (-20% deviancy)
- * `Unitary cohesion` (+20% unity)
+ * `Unitary cohesion` (+20% unity) NOTE: Might remove unity buff
  * `Constrocto bot` (+10% build speed)
  * `Assimilators` (Increase opinion malus to 500(Spiritualists 1000))
 
