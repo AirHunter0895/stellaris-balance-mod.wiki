@@ -5,7 +5,7 @@
 **Standard**
  * `Feudal Realm` TODO
  * `Philosopher king` (Experience gain(25%))
- * `Environmentalist` (-10% cg upkeep & -10% job upkeep)
+ * `Environmentalist` (-10% cg upkeep & -5% job upkeep)
  * `Efficient Bureaucracy` (Administrative cap +20%)
  * `Byzantine Bureaucracy` (Add -10% Pop Amenities Upkeep)      
  * `Corvée system` (Resettlement -25% & Housing -10%) 
