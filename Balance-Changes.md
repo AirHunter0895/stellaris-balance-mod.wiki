@@ -1,6 +1,6 @@
 ## CIVICS
 **Standard**
- * `Feudal Realm` TODO
+ * `Feudal Realm` (-20% sprawl from pops, try to add hegemon wargoal/add vassalize whenever) NOTE: Custom tool tip "Challenging civic"
  * `Philosopher king` (Experience gain(25%))
  * `Environmentalist` (-10% cg upkeep & -5% job upkeep)
  * `Efficient Bureaucracy` (Administrative cap +20%)
