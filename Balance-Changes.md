@@ -25,12 +25,12 @@
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
 
 **Hive minds**
- *`Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan +1 level cap) 
- *`Subsumed will` (Deviancy -20%)
- *`Divided Attention` (+20% Admin cap)
- *`Subspace Ephapse` (+25% Naval cap & +10 fleet command limit)
- *`Strength of legions` TODO
- *`Natural neural networks` (research alternative +2)
+ * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan +1 level cap) 
+ * `Subsumed will` (Deviancy -20%)
+ * `Divided Attention` (+20% Admin cap)
+ * `Subspace Ephapse` (+25% Naval cap & +10 fleet command limit)
+ * `Strength of legions` TODO
+ * `Natural neural networks` (research alternative +2)
  * NOTE: Ascetic might need a nerf.
 
 **Machine**
