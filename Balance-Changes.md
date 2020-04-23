@@ -52,6 +52,38 @@
 ## TRADITIONS
 ## ASCENSION PERKS
 ## ORIGINS
+ * `Common Ground` TODO
+ * `Galactic Doorstep`
+   * Changing the research rewards from 45% to 90%
+   * Buff archaeology site rewards from origin (At least 12 minor artifacts to a maximum of 24ish)
+   * increase resources from gateway events
+   * Nerf spawned fleet from gateway
+ * `Post Apocalyptic` 
+   * Give Tomb world hab (with species pop growth reduction of ~15-20%)
+   * Survivor changes (~15-20% pop growth malus(Potentially 25%) & +10 leader life span(removable))
+   * Neighboring planets are Tomb worlds
+ * `Mechanist` 
+   * 4 extra pops (2 extra energy districts)
+ * `Lost Colony`
+   * add same species opinion modifier (at least 200)
+ * `Calamitous Birth`
+   * Remove the growth penalty to a new colony
+   * decision to remove negative effects from meteor (1000 minerals & energy)
+ * `Life Seeded`
+   * Make Guaranteed planets Gaia worlds
+ * `Resource Consolidation`
+   * increase planet size(22)
+ * `Syncretic evolution`
+   * make servile pops able work specialist jobs (except research)
+   * Servile trait gives +10% worker output and -10% specialist output.
+ * `Shattered ring`
+   * add Ringworld habitability to pop
+   * replace blockers with features that add special resource building cap but not tech for the buildings
+ * `Void dweller`
+   * Change Void dweller trait (Replace 15% specialist & worker output with -15% housing & -15% growth speed(removable))
+ * `Scion`
+   * Make delay to fleet event (at least 30 years)
+   * Make admiral event give lvl 8 admiral instead of lvl 10
 ## TRAITS 
 **Standard**
  * `Resilient` (Defense army health +50%)
