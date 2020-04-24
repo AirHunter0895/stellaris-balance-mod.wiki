@@ -63,7 +63,7 @@
    * Survivor changes (~15-20% pop growth malus(Potentially 25%) & +10 leader life span(removable))
    * Neighboring planets are Tomb worlds
  * `Mechanist` 
-   * 4 extra pops (2 extra energy districts)
+   * 4 extra normal pops (1 extra energy district)
  * `Lost Colony`
    * add same species opinion modifier (at least 200)
  * `Calamitous Birth`
