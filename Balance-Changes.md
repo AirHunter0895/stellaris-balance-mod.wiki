@@ -92,8 +92,11 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * More peaceful empire growth focused
    * Add an extra -20% starbase influence cost
 * `Consecrated Worlds`
+   * TODO, send it to paradox with the message "plz fix"
    * "it is a mess" - Muggins 2020
    * Can consecrate colonized planets
+* `Mastery of Nature`
+   * Add -33% Clear Blocker Time
 ## ORIGINS
  * `Common Ground` TODO
  * `Galactic Doorstep`
