@@ -119,8 +119,13 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Eternal Vigilance`
    * Add Home Territory Fire Rate +25%
 * `Universal Transactions`
-   * Change to -30% Branch Office Cost
+   * Change to -33% Branch Office Cost
+* `Xeno-Compatibility`
+   * TODO
+* `Synthetic Age`
+   * Add +5% Robot Pop Production
 
+*Ascension Paths still to be discussed
 **All not mentioned have been discussed**
 ## ORIGINS
  * `Common Ground` TODO
