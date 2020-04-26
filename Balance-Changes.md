@@ -50,6 +50,24 @@
 
 **All not mentioned have been discussed**
 ## TRADITIONS
+* `Diplomacy Tradition`
+   * `Open Markets` (Add +10% diplomatic weight from economy (and keep the old modifier))
+   * `Security Shipping` (Change Base trade protection from 5 to 20)
+   * `Intent Coordination` (Ideally test: Add flat federation navy capacity by 20, if it doesn't work: Add naval capacity +10% (and keep the old modifier))
+   * `Finisher Effect` (+100% trust growth cap)
+* `Domination Tradition`
+   * ``
+   * ``
+   * ``
+   * ``
+   * ``
+   * ``
+* `Prosperity Tradition`
+   * ``
+* `Supremacy Tradition`
+   * ``
+* `Expansion Tradition`
+   * ``
 ## ASCENSION PERKS
 ## ORIGINS
  * `Common Ground` TODO
