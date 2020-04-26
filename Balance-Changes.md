@@ -80,11 +80,19 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Domination Tradition`
    * Same things as hive minds
 * `Prosperity Tradition`
-   * Same things as normal empires, extra housing, apply to habitats
+   * `Public Works` equivalent (Add +2 housing to habitation districts as well to that tradition)
 * `Synchroncity Tradition`
    * `Synchronized Agents` (-20% leader upkeep and -20% leader cost)
 
 ## ASCENSION PERKS
+* `Interstellar Dominion`
+   * TODO, deals with conquest, more aggressive empire growth
+   * One idea: Remove starbase influence cost -20%, keep claim influence cost -20%, add war exhaustion gain -20% reduction and something else?
+* `Imperial Prerogative`
+   * More peaceful empire growth focused
+   * Add an extra -20% starbase influence cost
+* `Consecrated Worlds`
+   * "it is a mess" - Muggins 2020
 ## ORIGINS
  * `Common Ground` TODO
  * `Galactic Doorstep`
