@@ -50,7 +50,7 @@
 
 **All not mentioned have been discussed**
 ## TRADITIONS
-**Normal Empire**
+**Standard**
 * `Diplomacy Tradition`
    * `Open Markets` (Add +10% diplomatic weight from economy (and keep the old modifier))
    * `Security Shipping` (Change Base trade protection from 5 to 20)
@@ -62,7 +62,6 @@
    * `Colonial Viceroys` (Replace with +1 soldier job from fortresses)
    * `Privy Council` (+2 Governor Level Cap and +2 Ruler Level Cap)
    * `Imperious Architecture` (Capital buildings, housing buildings and fortresses provide +1 housing each)
-   * `Finisher Effect` ()
 * `Prosperity Tradition`
    * ``
 * `Supremacy Tradition`
