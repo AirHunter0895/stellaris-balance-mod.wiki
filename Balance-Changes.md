@@ -55,7 +55,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Diplomacy Tradition`
    * `Open Markets` (Add +10% diplomatic weight from economy (and keep the old modifier))
    * `Security Shipping` (Change Base trade protection from 5 to 20)
-   * `Intent Coordination` (Ideally test: Add flat federation navy capacity by 20, if it doesn't work: Add naval capacity +10% (and keep the old modifier))
+   * `Intent Coordination` (TODO: Add flat federation navy capacity by 20, if it doesn't work: Add naval capacity +10% (and keep the old modifier))
    * `Finisher Effect` (Change to +100% trust growth cap)
 * `Domination Tradition`
    * `Starter Effect` (Replace it with +20% Edict Duration)
@@ -82,7 +82,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Prosperity Tradition`
    * Same things as normal empires, extra housing, apply to habitats
 * `Synchroncity Tradition`
-   * `Synchronized Agents (?)` (-20% leader upkeep and -20% leader cost)
+   * `Synchronized Agents` (-20% leader upkeep and -20% leader cost)
 
 ## ASCENSION PERKS
 ## ORIGINS
