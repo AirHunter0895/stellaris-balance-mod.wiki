@@ -84,6 +84,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Synchroncity Tradition`
    * `Synchronized Agents` (-20% leader upkeep and -20% leader cost)
 
+**All not mentioned have been discussed**
 ## ASCENSION PERKS
 * `Interstellar Dominion`
    * TODO, deals with conquest, more aggressive empire growth
@@ -96,7 +97,31 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * "it is a mess" - Muggins 2020
    * Can consecrate colonized planets
 * `Mastery of Nature`
-   * Add -33% Clear Blocker Time
+   * Add an extra -33% Clear Blocker Time
+* `World Shaper`
+   * Add +25% Terraforming Speed
+* `Transcendent Learning`
+   * Add 2 traits per level up instead of 1
+* `Shared Destiny`
+   * Change to Subject trust cap +200
+   * Idea: Tributary research tax, tributary gives science points to overlord)
+* `Enigmatic Engineering`
+   * Paradox plz: impossible for others to see your ship design
+   * Add 0.05 minor artifacts per month
+* `Galactic Force Projection`
+   * Change to +100 Naval Capacity
+* `Defenders of the Galaxy`
+   * Change to +50 Opinion from other Empires
+   * Add +50% Damage to Khan (Awakened Marauder)
+* `Grasp the Void`
+   * Add Ship Upkeep -10%
+   * Add Sublight Speed +10%
+* `Eternal Vigilance`
+   * Add Home Territory Fire Rate +25%
+* `Universal Transactions`
+   * Change to -30% Branch Office Cost
+
+**All not mentioned have been discussed**
 ## ORIGINS
  * `Common Ground` TODO
  * `Galactic Doorstep`
