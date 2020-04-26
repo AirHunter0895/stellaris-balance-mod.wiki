@@ -152,9 +152,10 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Syncretic evolution`
    * make servile pops able work specialist jobs (except research)
    * Servile trait gives +10% worker output and -10% specialist output.
- * `Shattered ring`
+ * `Shattered Ring`
    * add Ringworld habitability to pop
    * replace blockers with features that add special resource building cap but not tech for the buildings
+   * Idea: add events that fire at points of times that reduces clearing cost of blockers- these blockers restrict district building and jobs from buildings 
  * `Void dweller`
    * Change Void dweller trait (Replace 15% specialist & worker output with -15% housing & -15% growth speed(removable))
  * `Scion`
