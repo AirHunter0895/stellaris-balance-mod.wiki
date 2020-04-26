@@ -60,7 +60,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Domination Tradition`
    * `Starter Effect` (Replace it with +20% Edict Duration)
    * `Public Trust Officers` (Increase unity by +1 from enforcers (and keep the old modifier))
-   * `Colonial Viceroys` (Replace with +1 soldier job from fortresses)
+   * `Colonial Viceroys` (Replace with +1 soldier job from fortresses and +1 soldier job from capitals)
    * `Privy Council` (+2 Governor Level Cap and +2 Ruler Level Cap)
    * `Imperious Architecture` (Capital buildings, housing buildings and fortresses provide +1 housing each)
 * `Prosperity Tradition`
