@@ -50,18 +50,19 @@
 
 **All not mentioned have been discussed**
 ## TRADITIONS
+**Normal Empire**
 * `Diplomacy Tradition`
    * `Open Markets` (Add +10% diplomatic weight from economy (and keep the old modifier))
    * `Security Shipping` (Change Base trade protection from 5 to 20)
    * `Intent Coordination` (Ideally test: Add flat federation navy capacity by 20, if it doesn't work: Add naval capacity +10% (and keep the old modifier))
-   * `Finisher Effect` (+100% trust growth cap)
+   * `Finisher Effect` (Change to +100% trust growth cap)
 * `Domination Tradition`
-   * ``
-   * ``
-   * ``
-   * ``
-   * ``
-   * ``
+   * `Starter Effect` (Replace it with +20% Edict Duration)
+   * `Public Trust Officers` (Increase unity by +1 from enforcers (and keep the old modifier))
+   * `Colonial Viceroys` (Replace with +1 soldier job from fortresses)
+   * `Privy Council` (+2 Governor Level Cap and +2 Ruler Level Cap)
+   * `Imperious Architecture` (Capital buildings, housing buildings and fortresses provide +1 housing each)
+   * `Finisher Effect` ()
 * `Prosperity Tradition`
    * ``
 * `Supremacy Tradition`
