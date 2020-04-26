@@ -113,8 +113,8 @@
  * `Venerable` (3 points +80 lifespan)
  * `Enduring` (+25 lifespan)
  * `Very Strong` (7.5% basic resource output)
- *`Unruly` (1 point)
- *`Docile` (1 point) 
+ * `Unruly` (1 point)
+ * `Docile` (1 point) 
 
 **Machine**
  * `Luxerious` (+25% pop assembly cost)
