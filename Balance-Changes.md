@@ -93,6 +93,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * Add an extra -20% starbase influence cost
 * `Consecrated Worlds`
    * "it is a mess" - Muggins 2020
+   * Can consecrate colonized planets
 ## ORIGINS
  * `Common Ground` TODO
  * `Galactic Doorstep`
