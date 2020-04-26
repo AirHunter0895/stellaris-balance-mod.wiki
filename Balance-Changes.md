@@ -63,7 +63,10 @@
    * `Privy Council` (+2 Governor Level Cap and +2 Ruler Level Cap)
    * `Imperious Architecture` (Capital buildings, housing buildings and fortresses provide +1 housing each)
 * `Prosperity Tradition`
-   * ``
+   * `Public Works` (Add +2 housing to habitation districts as well to that tradition)
+   * `Interstellar Franchising` (Add +2 clerk jobs to habitation districts as well to that tradition)
+* `Discovery Tradition`
+   * `Databank Uplinks` (+20% Research Station Output)
 * `Supremacy Tradition`
    * ``
 * `Expansion Tradition`
