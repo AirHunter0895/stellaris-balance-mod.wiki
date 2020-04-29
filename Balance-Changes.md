@@ -86,9 +86,14 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 
 **All not mentioned have been discussed**
 ## ASCENSION PERKS
+* `Transcendence`
+   * Increase chance of success (Green to 90%, Yellow for 50%, Red 30%)
+   * Remove neutral option so rest of chance is negative
+* `Mind over matter`
+   * Telepaths +5% stab
+   * Latent psionic trait +5% happiness & +5% research
 * `Synth Ascension`
-   * Remove pop output bonus from synth ascension
-   * Make assembler jobs give 1 so you need more assemblers
+   * add 50% organic growth penalty (On top)
 * `Interstellar Dominion`
    * TODO, deals with conquest, more aggressive empire growth
    * One idea: Remove starbase influence cost -20%, keep claim influence cost -20%, add war exhaustion gain -20% reduction and something else?
@@ -190,4 +195,8 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Scintillating Skin` (0.03 crystals/pop)
  * `Volatile Excretions` (0.03 motes/pop)
 
-**Note: I use commas as a divider for different ideas.**
+##OVERALL
+ * Make Roboticist jobs give 1 assembly and increase Roboticists from robot assembly plant by 1
+   * Note: if nerf is weak remove the extra job
+ * Zro Artifact buffs
+   * active effect: Ruler experience +25% Ethics attraction +25% 
