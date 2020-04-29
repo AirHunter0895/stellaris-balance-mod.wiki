@@ -196,7 +196,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Volatile Excretions` (0.03 motes/pop)
 
 ##OVERALL
- * Make Roboticist jobs give 1 assembly and increase Roboticists from robot assembly plant by 1
+ * Make `Roboticist` jobs give 1 assembly and increase `Roboticists` from robot assembly plant by 1
    * Note: if nerf is weak remove the extra job
- * Zro Artifact buffs
-   * active effect: Ruler experience +25% Ethics attraction +25% 
+ * `Zroni Relic` buffs
+   * active effect: stability +5% Ethics attraction +25% 
