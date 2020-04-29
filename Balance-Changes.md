@@ -198,6 +198,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Volatile Excretions` (0.03 motes/pop)
 
 ##OVERALL
+
 **Jobs**
  * `Roboticist`
    * Note: if nerf is weak remove the extra job
@@ -206,6 +207,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * IDEA: increase amenities by 1
  * `Medical worker`
    * +10% growth
+
 **Psionic stuff**
  * `Shroud`
    * increase duration to 10 years
