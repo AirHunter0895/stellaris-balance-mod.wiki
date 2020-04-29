@@ -197,7 +197,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Scintillating Skin` (0.03 crystals/pop)
  * `Volatile Excretions` (0.03 motes/pop)
 
-##OVERALL
+##OVERALL##
 
 **Jobs**
  * `Roboticist`
