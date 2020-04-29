@@ -215,3 +215,15 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * Remove neutral option
  * `Psionic archive`
    * 33% shroud breach cooldown reduction
+
+**Premade empires**
+ * `Blorg`
+   * Add Natural Sociologists
+ * `Kel-Azaan Republic`
+   * Remove diviants
+ * `Kingdom of Yondarim`
+   * Add Talanted
+ * `XT-489 Eliminator`
+   * Add Durable
+ * `Earth Custodianship`
+   * Add High Bandwith
