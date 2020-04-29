@@ -87,11 +87,10 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 **All not mentioned have been discussed**
 ## ASCENSION PERKS
 * `Transcendence`
-   * Increase chance of success (Green to 90%, Yellow for 50%, Red 30%)
-   * Remove neutral option so rest of chance is negative
+   * Psionic +10% happiness
 * `Mind over matter`
    * Telepaths +5% stab
-   * Latent psionic trait +5% happiness & +5% research
+   * Latent Psionic trait +5% research & +5% happiness 
 * `Synth Ascension`
    * add 50% organic growth penalty (On top)
 * `Interstellar Dominion`
@@ -198,5 +197,9 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 ##OVERALL
  * Make `Roboticist` jobs give 1 assembly and increase `Roboticists` from robot assembly plant by 1
    * Note: if nerf is weak remove the extra job
- * `Zroni Relic` buffs
-   * active effect: stability +5% Ethics attraction +25% 
+ * `Shroud`
+   * increase duration to 10 years
+   * Increase chance of success (Green to 90%, Yellow for 50%, Red 30%)
+   * Remove neutral option
+ * `Psionic archive`
+   * 33% shroud breach cooldown reduction
