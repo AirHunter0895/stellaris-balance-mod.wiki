@@ -36,7 +36,7 @@
  * `Subspace Ephapse` (+25% Naval cap & +10 fleet command limit)
  * `Strength of legions` (-50% Army build speed & +25% Army damage & -25% army upkeep(removing experience))
  * `Natural neural networks` (research alternative +2)
- * NOTE: Ascetic might need a nerf.
+ * `Ascetic` (remove Hab bonus)
 
 **Machine**
  * `Delegated functions` (Complex drone output +5%)
