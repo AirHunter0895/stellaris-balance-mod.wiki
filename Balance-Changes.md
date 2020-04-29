@@ -51,6 +51,7 @@
 **All not mentioned have been discussed**
 ## TRADITIONS
 NOTE: if we make a change in traditions that stays the same with all empires, apply it to all empires
+
 **Standard**
 * `Diplomacy Tradition`
    * `Open Markets` (Add +10% diplomatic weight from economy (and keep the old modifier))
@@ -68,12 +69,14 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * `Interstellar Franchising` (Add +2 clerk jobs to habitation districts as well to that tradition)
 * `Discovery Tradition`
    * `Databank Uplinks` (+20% Research Station Output)
+
 **Hive Minds**
 * `Domination Tradition`
    * `Public Trust Officers` equivalent (Same as standard tradition)
    * `Colonial Viceroys` equivalent (Replace with +1 warrior drone and +1 housing from fortresses, NOTE: look this over afterwards)
 * `Prosperity Tradition`
    * `Public Works` equivalent (Add +2 housing to habitation districts as well to that tradition)
+
 **Machine Empires**
 * `Versatility Tradition`
    * `Finisher Effect` (change to -75% refund per demolished building or district)
