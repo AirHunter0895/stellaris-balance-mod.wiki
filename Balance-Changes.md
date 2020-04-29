@@ -86,6 +86,9 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 
 **All not mentioned have been discussed**
 ## ASCENSION PERKS
+* `Synth Ascension`
+   * Remove pop output bonus from synth ascension
+   * Make assembler jobs give 1 so you need more assemblers
 * `Interstellar Dominion`
    * TODO, deals with conquest, more aggressive empire growth
    * One idea: Remove starbase influence cost -20%, keep claim influence cost -20%, add war exhaustion gain -20% reduction and something else?
