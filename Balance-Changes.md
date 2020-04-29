@@ -6,7 +6,7 @@
  * `Efficient Bureaucracy` (Administrative cap +20%)
  * `Byzantine Bureaucracy` (Add -10% Pop Amenities Upkeep)      
  * `Corvée system` (Resettlement -25% & Housing -10%) 
- * `Idealistic Foundation` (+10% happiness & medical workers +2 unity)
+ * `Idealistic Foundation` (+10% happiness & medical workers +2 unity -20% priest upkeep)
  * `Shadow Council` (ruler +10% trade and amenities)
  * `Nationalistic Zeal` (+1Max rivalries and -20% war exhaustion(removing claim cost))
  * `Barbaric Despoilers` (Ship build cost -15% & opinion malus tripled)
@@ -61,7 +61,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Domination Tradition`
    * `Starter Effect` (Replace it with +20% Edict Duration)
    * `Public Trust Officers` (Increase unity by +1 from enforcers (and keep the old modifier))
-   * `Colonial Viceroys` (Replace with +1 soldier job from fortresses and +1 soldier job from capitals)
+   * `Colonial Viceroys` (give 1(maybe change to 2) stab per soldier)
    * `Privy Council` (+2 Governor Level Cap and +2 Ruler Level Cap)
    * `Imperious Architecture` (Capital buildings, housing buildings and fortresses provide +1 housing each)
 * `Prosperity Tradition`
@@ -198,8 +198,15 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Volatile Excretions` (0.03 motes/pop)
 
 ##OVERALL
- * Make `Roboticist` jobs give 1 assembly and increase `Roboticists` from robot assembly plant by 1
+**Jobs**
+ * `Roboticist`
    * Note: if nerf is weak remove the extra job
+   * Make `Roboticist` jobs give 1 assembly and increase `Roboticists` from robot assembly plant by 1
+ * `Clerks`
+   * IDEA: increase amenities by 1
+ * `Medical worker`
+   * +10% growth
+**Psionic stuff**
  * `Shroud`
    * increase duration to 10 years
    * Increase chance of success (Green to 90%, Yellow for 50%, Red 30%)
