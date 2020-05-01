@@ -226,3 +226,12 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * Add Durable
  * `Earth Custodianship`
    * Add High Bandwith
+
+## Test branch
+* `Decisions`
+ * `Crime lord deal`
+   * 5% stab
+ * `Martial law`
+   * ?
+* `Deficits`
+   * increase negative
