@@ -19,7 +19,7 @@
  * `Parliamentary System` (+33% faction infuence & +50% ethic shift)
  * `Free haven` (100% immigration pull)
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
-
+ * `Technocracy` (0.5 unity instead of 1)
 **Megacorp**
  * `Criminal heritage` (NOTE: Add building variant for criminal heritage and gospel of the masses)
  * `Trading posts` (Mining station output +10% & Research station output +10%)
@@ -62,9 +62,9 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 * `Domination Tradition`
    * `Starter Effect` (Replace it with +20% Edict Duration)
    * `Public Trust Officers` (Increase unity by +1 from enforcers (and keep the old modifier))
-   * `Colonial Viceroys` (give 1(maybe change to 2) stab per soldier)
+   * `Colonial Viceroys` (Leader pool size +2)
    * `Privy Council` (+2 Governor Level Cap and +2 Ruler Level Cap)
-   * `Imperious Architecture` (Capital buildings, housing buildings and fortresses provide +1 housing each)
+   * `Imperious Architecture` (Capital buildings, lvl 1 housing buildings provide +1 housing, lvl 2 housing buildings provide +2 housing)
 * `Prosperity Tradition`
    * `Public Works` (Add +2 housing to habitation districts as well to that tradition)
    * `Interstellar Franchising` (Add +2 clerk jobs to habitation districts as well to that tradition)
@@ -74,7 +74,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 **Hive Minds**
 * `Domination Tradition`
    * `Public Trust Officers` equivalent (Same as standard tradition)
-   * `Colonial Viceroys` equivalent (Replace with +1 warrior drone and +1 housing from fortresses, NOTE: look this over afterwards)
+   * `Colonial Viceroys` equivalent (Leader pool size +2)
 * `Prosperity Tradition`
    * `Public Works` equivalent (Add +2 housing to habitation districts as well to that tradition)
 
@@ -206,8 +206,6 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Roboticist`
    * Note: if nerf is weak remove the extra job
    * Make `Roboticist` jobs give 1 assembly and increase `Roboticists` from robot assembly plant by 1
- * `Clerks`
-   * IDEA: increase amenities by 1
  * `Medical worker`
    * +10% growth
 
