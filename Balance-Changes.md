@@ -183,8 +183,8 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Weak` (2.5% basic resource output) 
 
 **Machine**
- * `Luxerious` (+25% pop assembly cost)
- * `Recycled` (-25% pop assembly cost)
+ * `Luxerious` (+33% pop assembly cost)
+ * `Recycled` (-33% pop assembly cost)
  * `mass produced` (+10% pop assembly speed)
  * `custom made` (-10% pop assembly speed)
  * `Uncanny` (2 points)
@@ -196,7 +196,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Gaseous Byproducts` (0.03 gas/pop)
  * `Scintillating Skin` (0.03 crystals/pop)
  * `Volatile Excretions` (0.03 motes/pop)
-
+ * NOTE: Potential nerf is 0,02 motes/pop
 ## MISC
 
 **Jobs**
