@@ -6,16 +6,16 @@
  * `Efficient Bureaucracy` (Administrative cap +20%)
  * `Byzantine Bureaucracy` (Add -10% Pop Amenities Upkeep)      
  * `Corvée system` (Resettlement -25% & Housing -10%) 
- * `Idealistic Foundation` (+10% happiness & medical workers +2 unity -20% priest upkeep)
+ * `Idealistic Foundation` (+10% happiness & medical workers +2 unity)
  * `Shadow Council` (ruler +10% trade and amenities)
  * `Nationalistic Zeal` (+1Max rivalries and -20% war exhaustion(removing claim cost))
  * `Barbaric Despoilers` (Ship build cost -15% & opinion malus tripled)
- * `Warrior Culture` (Army upkeep -20%)  
- * `Aristocratic Elite` (nobles +8 amenities)
+ * `Warrior Culture` (Army upkeep -20% & army damage 20%)  
+ * `Aristocratic Elite` (nobles +5 amenities)
  * `Beacon of liberty` (+20% unity)
  * `Imperial Cult` (25% governing ethics attraction)
  * `Cutthroat politics` (-25% edict cost)
- * `Citizen Service` (Naval cap +25%)
+ * `Citizen Service` (Naval cap +20%)
  * `Parliamentary System` (+33% faction infuence & +50% ethic shift)
  * `Free haven` (100% immigration pull)
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
@@ -31,22 +31,23 @@
 
 **Hive minds**
  * `Pooled knowledge` (+25% Leader xp gain & +20 leader lifespan) 
- * `Subsumed will` (Deviancy -20%)
+ * `Subsumed will` (Deviancy -20% & empire sprawl from pops -30%)
  * `Divided Attention` (+20% Admin cap)
- * `Subspace Ephapse` (+25% Naval cap & +10 fleet command limit)
+ * `Subspace Ephapse` (+20% Naval cap & +10 fleet command limit)
  * `Strength of legions` (-50% Army build speed & +25% Army damage & -25% army upkeep(removing experience))
  * `Natural neural networks` (research alternative +2)
  * `Ascetic` (remove Hab bonus)
 
 **Machine**
- * `Delegated functions` (Complex drone output +5%)
+ * `Delegated functions` (Complex drone output +5% & remove leader pool modifier)
  * `Zero waste protocols` (-5% job upkeep)
  * `Warbots` (-50% Army build speed & +25% Army damage & -25% Army upkeep(removing experience))
  * `Static research` (+5% research speed)
  * `Factory overclocking` (+25% Leader xp gain, potentially adding +2 leader lvl cap) 
- * `OTA updates` (-20% deviancy)
+ * `OTA updates` (-20% deviancy & -30% empire sprawl from pops)
  * `Constrocto bot` (+10% build speed)
  * `Assimilators` (Increase opinion malus to 500(Spiritualists 1000))
+ * `Rapid replicator` (+15% Assembly speed)
 
 **All not mentioned have been discussed**
 ## TRADITIONS
@@ -138,7 +139,8 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
 *Ascension Paths still to be discussed
 **All not mentioned have been discussed**
 ## ORIGINS
- * `Common Ground` TODO
+ * `Common Ground`
+   * Make federation lvl 2 at start
  * `Galactic Doorstep`
    * Changing the research rewards from 45% to 90%
    * Buff archaeology site rewards from origin (At least 12 minor artifacts to a maximum of 24ish)
@@ -146,15 +148,16 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
    * Nerf spawned fleet from gateway
  * `Post Apocalyptic` 
    * Give Tomb world hab (with species pop growth reduction of ~15-20%)
-   * Survivor changes (~15-20% pop growth malus(Potentially 25%) & +10 leader life span(removable))
+   * Survivor changes ( -25% growth speed, +25% army health & +25% army morale damage (removable))
    * Neighboring planets are Tomb worlds
+   * Change description
  * `Mechanist` 
    * 4 extra normal pops (1 extra energy district)
  * `Lost Colony`
    * add same species opinion modifier (at least 200)
  * `Calamitous Birth`
    * Remove the growth penalty to a new colony
-   * decision to remove negative effects from meteor (1000 minerals & energy)
+   * decision to remove negative effects from meteor (1000 minerals & energy (Requires terraforming tech))
  * `Life Seeded`
    * Make Guaranteed planets Gaia worlds
  * `Resource Consolidation`
