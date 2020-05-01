@@ -169,8 +169,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Void dweller`
    * Change Void dweller trait (Replace 15% specialist & worker output with -15% housing & -15% growth speed(removable))
  * `Scion`
-   * Make delay to fleet event (at least 30 years)
-   * Make admiral event give lvl 8 admiral instead of lvl 10
+   * Make delay to fleet event (at least 50 years)
 ## TRAITS 
 **Standard**
  * `Resilient` (Defense army health +50%)
