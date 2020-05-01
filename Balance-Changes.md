@@ -180,7 +180,7 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Very Strong` (7.5% basic resource output)
  * `Unruly` (1 point)
  * `Docile` (1 point)
- * `Weak` (2.5%) 
+ * `Weak` (2.5% basic resource output) 
 
 **Machine**
  * `Luxerious` (+25% pop assembly cost)
