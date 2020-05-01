@@ -179,7 +179,8 @@ NOTE: if we make a change in traditions that stays the same with all empires, ap
  * `Enduring` (+25 lifespan)
  * `Very Strong` (7.5% basic resource output)
  * `Unruly` (1 point)
- * `Docile` (1 point) 
+ * `Docile` (1 point)
+ * `Weak` (2.5%) 
 
 **Machine**
  * `Luxerious` (+25% pop assembly cost)
