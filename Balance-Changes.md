@@ -20,6 +20,7 @@
  * `Free haven` (100% immigration pull)
  * `Functional architecture` (-10% build cost && -10% build upkeep && -10% build speed)
  * `Technocracy` (0.5 unity instead of 1)
+
 **Megacorp**
  * `Criminal heritage` (NOTE: Add building variant for criminal heritage and gospel of the masses)
  * `Trading posts` (Mining station output +10% & Research station output +10%)
